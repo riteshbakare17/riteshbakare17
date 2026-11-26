@@ -87,5 +87,3 @@
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 ---
-
-⭐ *"Building intelligent software, one project at a time."*
